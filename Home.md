@@ -10,4 +10,9 @@ Motivation
 
 1.Opportunity to write Tests
 
+why the separation Factory/Live object
+-avoid data search
+-Sesign goal is application structue not data structure
+
+
 
